@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "skills": [
     {
       "repo": "emilkowalski/skills",
@@ -11,13 +11,9 @@
         "skills/animation-performance",
         "skills/apple-design",
         "skills/break-ui",
-        "skills/remove-animations",
-        "skills/choreograph",
         "skills/gestures",
         "skills/learn-taste",
-        "skills/write-swift",
-        "skills/improve-animations",
-        "skills/find-animation-opportunities"
+        "skills/write-swift"
       ]
     },
     {
@@ -38,7 +34,11 @@
   "removedSkills": [
     "ask-emil",
     "web-design-guidelines",
-    "mobile-native"
+    "mobile-native",
+    "remove-animations",
+    "choreograph",
+    "improve-animations",
+    "find-animation-opportunities"
   ],
   "plugins": [
     {
