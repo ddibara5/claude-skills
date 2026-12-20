@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "skills": [
     {
       "repo": "emilkowalski/skills",
-      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "paths": [
         "skills/emil-design-eng",
         "skills/review-animations",
@@ -44,7 +44,7 @@
     {
       "marketplace": "pbakaus/impeccable",
       "name": "impeccable",
-      "seen": "ddd7655cbc39e6d71925c083991369ffdd417c95"
+      "seen": "ba1ff6f68a9f5ac8b0ef3275214765a0ec41a83f"
     }
   ],
   "disabledPlugins": [
