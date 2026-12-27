@@ -3,12 +3,10 @@
   "skills": [
     {
       "repo": "emilkowalski/skills",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "paths": [
         "skills/emil-design-eng",
-        "skills/review-animations",
-        "skills/animate",
-        "skills/animation-performance",
+        "skills/improve-animations",
         "skills/apple-design",
         "skills/break-ui",
         "skills/gestures",
@@ -37,8 +35,10 @@
     "mobile-native",
     "remove-animations",
     "choreograph",
-    "improve-animations",
-    "find-animation-opportunities"
+    "find-animation-opportunities",
+    "animate",
+    "review-animations",
+    "animation-performance"
   ],
   "plugins": [
     {
