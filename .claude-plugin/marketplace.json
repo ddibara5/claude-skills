@@ -1,0 +1,11 @@
+{
+  "name": "dave-skills",
+  "owner": { "name": "Dave" },
+  "plugins": [
+    {
+      "name": "dave-design-hook",
+      "source": "./plugins/dave-design-hook",
+      "description": "Reminds Claude which of Dave's design skills to load when design work starts."
+    }
+  ]
+}

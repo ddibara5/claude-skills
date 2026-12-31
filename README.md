@@ -9,6 +9,12 @@ Design and Swift skills for Dave's Claude Code sessions: cloud sessions, and the
   skills that are not in the lock (such as `ios-reference-build`).
 - `test-setup.sh`: runs `setup.sh` against a throwaway HOME and checks the rules above. Run it after editing `setup.sh`.
 - `UPDATE.md`: what the weekly update job does (auto-merge policy).
+- `plugins/dave-design-hook/`: a small plugin whose only job is a hook. It reminds Claude, once per conversation for
+  each skill, to load `dave-design` (any design work), `impeccable` (a UI file), `dataviz` (a chart), and `dave-pages`
+  with `croqui:design` (publishing a page). The skills themselves live in Dave's Claude account. Added as a marketplace
+  in the Claude app, so it syncs to every surface; `setup.sh` does not install it. After a change, raise `version` in
+  its `plugin.json` and run its `test_remind.py`.
+  To install by hand: `/plugin install dave-design-hook --marketplace ddibara5/claude-skills`
 - `skills/`: skills written by the monthly review job, installed through lock entries that point at this repo
   (`source: skills-review`, with an `added` date). Rules are in `UPDATE.md`.
 
