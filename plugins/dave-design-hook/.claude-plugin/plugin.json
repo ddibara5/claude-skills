@@ -1,0 +1,6 @@
+{
+  "name": "dave-design-hook",
+  "version": "1.0.0",
+  "description": "Reminds Claude which of Dave's design skills to load when design work starts.",
+  "author": { "name": "Dave" }
+}
