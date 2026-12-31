@@ -29,5 +29,5 @@ done
 [ ! -e "$H/.claude/skills/mobile-native" ] || fail "removedSkills entry mobile-native still installed"
 [ ! -e "$H/.claude/skills/swiftui-expert-skill" ] || fail "installed a skill that ships scripts"
 grep -q "SKIPPED swiftui-expert-skill" <<<"$out" || fail "no SKIPPED message for the script skill"
-python3 -c 'import json,sys; e=json.load(open(sys.argv[1]))["enabledPlugins"]; assert e["frontend-design@claude-plugins-official"] is False and e["impeccable@impeccable"] is True' "$H/.claude/settings.json" || fail "plugin settings wrong"
+python3 -c 'import json,sys; e=json.load(open(sys.argv[1]))["enabledPlugins"]; assert e["frontend-design@claude-plugins-official"] is False and e["impeccable@impeccable"] is False' "$H/.claude/settings.json" || fail "plugin settings wrong"
 echo "PASS"

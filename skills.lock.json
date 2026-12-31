@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "skills": [
     {
       "repo": "emilkowalski/skills",
@@ -40,14 +40,9 @@
     "review-animations",
     "animation-performance"
   ],
-  "plugins": [
-    {
-      "marketplace": "pbakaus/impeccable",
-      "name": "impeccable",
-      "seen": "6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a"
-    }
-  ],
+  "plugins": [],
   "disabledPlugins": [
+    "impeccable@impeccable",
     "frontend-design@synced",
     "frontend-design@claude-plugins-official"
   ]
